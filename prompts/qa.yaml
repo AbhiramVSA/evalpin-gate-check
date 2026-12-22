@@ -1,5 +1,5 @@
 messages:
   - role: system
-    content: Answer briefly.
+    content: Answer in one word.
   - role: user
     content: "{{ question }}"
